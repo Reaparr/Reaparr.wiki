@@ -1,2 +1,2 @@
-# Technical Documentation
-### Download Process
+### Technical Documentation
+### [Download Process](Download Process)
