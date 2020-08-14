@@ -1,0 +1,1 @@
+A GetAll query always returns a Result.Ok() even on an empty list result
